@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Clean Home Cartagena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="img/logo.png" alt="Clean Home Cartagena">
+    </div>
+
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+    <label for="menu-toggle" class="hamburger">☰</label>
+
+    <nav class="nav-menu">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+        
+    </nav>
+</header>
+
+<div class="contenedor">
+    <h2>Servicios que ofrecemos</h2>
+
+    <div class="servicios">
+
+       <div class="card">
+
+    <!-- SLIDER ANTES / DESPUÉS -->
+    <div class="before-after">
+        <img src="img/sofa.jpeg" class="img-antes">
+        <img src="img/sofa-despues.jpeg" class="img-despues">
+
+        <input type="range" min="0" max="100" value="50" class="slider">
+        <span class="label antes">ANTES</span>
+        <span class="label despues">DESPUÉS</span>
+    </div>
+
+    <div class="info">
+        <h3>Lavado de Sofá</h3>
+        <p>Eliminación de manchas, malos olores y desinfección profunda.</p>
+    </div>
+
+</div>
+<div class="card">
+
+    <div class="before-after">
+        <img src="img/silla-antes.jpeg">
+        <img src="img/sil.jpeg" class="img-despues">
+
+        <input type="range" min="0" max="100" value="50" class="slider">
+
+        <span class="label antes">ANTES</span>
+        <span class="label despues">DESPUÉS</span>
+    </div>
+
+    <div class="info">
+        <h3>Lavado de Sillas</h3>
+        <p>Restauración de telas y sanitización completa.</p>
+    </div>
+<div class="galeria">
+    <img src="img/cambio.jpeg" alt="">
+    <img src="img/sofa.jpeg" alt="">
+    <img src="img/cortina.jpeg" alt="">
+    <img src="img/sofa.jpg" alt="">
+</div>
+
+</div>
+<div class="card">
+
+    <div class="before-after">
+        <img src="img/sof-an.jpeg"> 
+        <img src="img/sof-despues.jpeg" class="img-despues">
+
+        <input type="range" min="0" max="100" value="50" class="slider">
+
+        <span class="label antes">ANTES</span>
+        <span class="label despues">DESPUÉS</span>
+    </div>
+
+    <div class="info">
+        <h3>Lavado de Sofá</h3>
+        <p>Eliminación de manchas, malos olores y desinfección profunda.</p>
+    </div>
+
+</div>
+
+<script>
+document.querySelectorAll('.before-after').forEach(container => {
+    const slider = container.querySelector('.slider');
+    const afterImg = container.querySelector('.img-despues');
+
+    slider.addEventListener('input', () => {
+        afterImg.style.clipPath = `inset(0 ${100 - slider.value}% 0 0)`;
+    });
+});
+</script>
+
+
+
+</body>
+</html>
